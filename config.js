@@ -8,7 +8,7 @@ const CONFIG = {
   學號: "B1401083",
 
   // ② 你的 App 名稱（會顯示在網頁最上方）
-  App名稱: "我的 AI 小幫手",
+  App名稱: "我的保養品小幫手",
 
   // ③ Teachable Machine 的模型連結
   //    範例："https://teachablemachine.withgoogle.com/models/o7kv2yYTQ/"
